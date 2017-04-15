@@ -20,3 +20,7 @@ tlmgr update --all
 
 ### 为什么提示 "font-not-found" 错误
 因为缺少字体，Linux 和 OS X 中往往缺少仿宋字体。
+
+
+### 参考文献出错之后怎么改都不对了
+删掉 `main.bbl`，然后重新编译即可。
