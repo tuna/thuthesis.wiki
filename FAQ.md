@@ -21,7 +21,7 @@ tlmgr update --all
 删掉 `main.bbl`，然后重新编译即可。
 
 ### 为什么提示 "font-not-found" 错误
-因为缺少字体，Linux 和 OS X 中往往缺少仿宋字体。
+因为缺少字体，Linux 和 OS X 中往往缺少仿宋字体。可以找同学的 Windows 机器拷贝一组字体，按「自定义字体」方式设置。
 
 ### 如何使用自定义字体？
 在论文所在目录新建一个文件，名为`ctex-fontset-custom.def`，然后在模板选项中设置`fontset=custom`，例如 `\documentclass[type=master,fontset=custom]{thuthesis}`。`ctex-fontset-custom.def` 内容按如下格式填，将具体字体改为所需字体即可。
