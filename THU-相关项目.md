@@ -7,4 +7,4 @@
 
 - https://github.com/Trinkle23897/THU-Beamer-Theme
 
-https://github.com/wuchlei/tsinghua-beamer-theme
+- https://github.com/wuchlei/tsinghua-beamer-theme
