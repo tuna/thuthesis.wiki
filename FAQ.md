@@ -1,3 +1,10 @@
+### 数学公式的字体为何不是 LaTeX 默认的 Computer Modern？
+
+《写作指南》中要求西文字体使用 Times New Roman，而 Computer Modern 的字形比 Times 要细很多，所以两者并不搭配。其次，《写作指南》还要求数学符号遵守 GB/T 3102.11—1993（虽然在实际中可能要求并不严格），Computer Modern 的字形无法满足该标准，比如正体的 `$\pi$` 和正体的积分号。所以模板中使用了 `unicode-math` 宏包配置数学字体，用户可以选择 [`XITS`](https://ctan.org/pkg/xits)（默认）、[`STIX2`](https://ctan.org/pkg/stix2-otf)。
+
+如果用户实在需要 LaTeX 默认风格的数学符号，可以设置 `math-font = newcm` 选择 [New Computer Modern](https://www.ctan.org/pkg/newcomputermodern)。
+
+
 ### 为何更新了模板后编译出的结果还是旧版的格式？
 
 这是由于只更新了 `.dtx` 文件，没有更新 `.cls` 模板文件，导致编译时调用了旧版的 `.cls`。应该使用 `xetex thuthesis.dtx` 生成新版的 `.cls`。
